@@ -82,4 +82,4 @@ Now you can add some details in there
 ![image](https://user-images.githubusercontent.com/99190689/201492644-43a31fcf-c8b2-4272-bb98-c28cd00d00fd.png)
 ![image](https://user-images.githubusercontent.com/99190689/201492688-3ad56eb2-2d1b-4343-93d9-d3deef7fb8a2.png)
 
-For Images refer to [Image Guide](https://github.com/tobid7vx/dc-client/wiki/Image Guide)
+For Images refer to [Image Guide](https://github.com/tobid7vx/dc-client/wiki/Image-Guide)
