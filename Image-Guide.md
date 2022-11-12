@@ -14,3 +14,4 @@ After Selecting you can change the name. take a note of it because you need it l
 Go to dc client and add your image name to the Image section.
 
 ![image](https://user-images.githubusercontent.com/99190689/201492897-46faaabd-45e8-4d22-99ba-f91a923ff67d.png)
+![image](https://user-images.githubusercontent.com/99190689/201492942-8ad7a98b-9b8e-4ce1-b95e-d4e2d19481ab.png)
