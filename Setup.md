@@ -1,5 +1,4 @@
-# Setup
-## 1. Make sure that VC Runtime is installed.
+# 1. Make sure that VC Runtime is installed.
 Go to Settings
 
 ![image](https://user-images.githubusercontent.com/99190689/201473239-4a21ea3d-dadc-4903-8ce9-6b84b880e54a.png)
@@ -17,7 +16,7 @@ Go to Settings
 If it Is Installed you can go to step 3.
 
 If not go to step 2.
-## 2. Setup VC Runtime
+# 2. Setup VC Runtime
 Go to [this](https://visualstudio.microsoft.com/de/downloads/) Website and Scroll down to All Downloads and Select Other Tools, Frameworks, and Redistributables 
 
 ![image](https://user-images.githubusercontent.com/99190689/201473571-b8a67ed4-b77c-403e-9c3d-0167911b2df1.png)
